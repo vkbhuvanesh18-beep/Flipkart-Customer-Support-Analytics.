@@ -16,7 +16,7 @@ Customer Support Data Analysis and Customer Satisfaction (CSAT) Prediction using
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn and Jupyter Notebook.
 
 ## Project Explanation Video
-The 7+ minute explanation video is uploaded in this repository.
+The 12+ minute explanation video is uploaded in this repository.
 
 [Watch Explanation Video](Flipkart_Customer_Support_Explanation.mp4)
 
