@@ -1,0 +1,21 @@
+FLIPKART CUSTOMER SUPPORT DATA ANALYSIS & CSAT PREDICTION
+FINAL PROJECT REPORT
+
+Dataset
+- Rows: 85,907
+- Columns: 20
+- Target: CSAT Score (classes 1 to 5)
+- Target counts: {1: 11230, 2: 1283, 3: 2558, 4: 11219, 5: 59617}
+
+Workflow completed
+1. Exploratory data analysis: dataset profile, missing values, duplicates, CSAT distribution, support channel/category/shift/tenure summaries, response-time feature creation and visual analysis.
+2. Machine learning: stratified train/test split, preprocessing with imputation and one-hot encoding, resource-aware Extra Trees classifier, evaluation metrics and confusion matrix.
+3. Model artifact: flipkart_csat_extratrees.joblib (saved and reload-tested within notebook).
+
+Reproducibility and limitations
+- Both notebooks were executed successfully in the project environment and their outputs are saved in the notebooks.
+- To fit available runtime/memory, model training uses a stratified training subset (up to approximately 3,000 rows); the test split remains separate. Results therefore describe this resource-aware run and should not be represented as full-dataset training.
+- The model is a baseline academic analysis, not a production customer-support decision system.
+- Explanation video is intentionally not included, as requested.
+
+See ML_Execution_Results.txt and the executed notebooks for numerical outputs and plots.

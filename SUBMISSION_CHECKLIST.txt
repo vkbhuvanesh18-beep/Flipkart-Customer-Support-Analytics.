@@ -1,0 +1,12 @@
+SUBMISSION CONTENTS
+[Included] Customer_support_data.csv
+[Included] Flipkart_Customer_Support_EDA.ipynb (executed)
+[Included] Flipkart_Customer_Support_ML.ipynb (executed)
+[Included] flipkart_csat_extratrees.joblib (saved and reload-tested)
+[Included] ML_Execution_Results.txt
+[Included] Final_Project_Report.txt
+[Included] Flipkart_Customer_Support_Project_Presentation.pptx
+[Included] README_Flipkart_Project.txt
+[Not included by request] Explanation video
+
+Before uploading, open both notebooks once in Jupyter/Colab and confirm outputs render in your environment. The training subset is documented in the report.

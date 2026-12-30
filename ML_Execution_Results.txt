@@ -1,0 +1,71 @@
+Dataset shape: (85907, 20)
+
+                              Unique id channel_name  ... Agent Shift CSAT Score
+0  7e9ae164-6a8b-4521-a2d4-58f7c9fff13f      Outcall  ...     Morning          5
+1  b07ec1b0-f376-43b6-86df-ec03da3b2e16      Outcall  ...     Morning          5
+2  200814dd-27c7-4149-ba2b-bd3af3092880      Inbound  ...     Evening          5
+3  eb0d3e53-c1ca-42d3-8486-e42c8d622135      Inbound  ...     Evening          5
+4  ba903143-1e54-406c-b969-46c52f92e5df      Inbound  ...     Morning          5
+
+[5 rows x 20 columns]
+X shape: (85907, 12)  target classes: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+Class proportions:
+
+CSAT Score
+1    0.130723
+2    0.014935
+3    0.029776
+4    0.130595
+5    0.693971
+Name: share, dtype: float64
+Train: (68725, 12) Test: (17182, 12)
+Training rows used: 2997
+
+         model  accuracy  balanced_accuracy  macro_f1  weighted_f1  fit_seconds
+0  Extra Trees  0.304039           0.222786  0.184594     0.372315          0.3
+Selected model: Extra Trees (resource-aware configuration)
+Configuration: {'n_estimators': 15, 'min_samples_leaf': 8, 'class_weight': 'balanced'}
+
+Accuracy: 0.304
+Balanced accuracy: 0.2228
+Macro F1: 0.1846
+Weighted F1: 0.3723
+              precision    recall  f1-score   support
+
+           1       0.18      0.28      0.22      2246
+           2       0.02      0.12      0.03       256
+           3       0.03      0.16      0.05       512
+           4       0.13      0.21      0.16      2244
+           5       0.74      0.34      0.46     11924
+
+    accuracy                           0.30     17182
+   macro avg       0.22      0.22      0.18     17182
+weighted avg       0.56      0.30      0.37     17182
+
+
+<Figure size 640x480 with 2 Axes>
+                         mean_macro_f1_drop
+Sub-category                       0.017908
+category                           0.016823
+Supervisor                         0.014950
+channel_name                       0.014314
+issue_weekday                      0.002065
+Agent_name                         0.000000
+connected_handling_time            0.000000
+issue_hour                        -0.000788
+Agent Shift                       -0.003265
+response_minutes                  -0.005894
+Manager                           -0.006674
+Tenure Bucket                     -0.006777
+<Figure size 800x500 with 1 Axes>
+H1 Kruskal-Wallis statistic: 151.1140546628655 p-value: 1.5346168447971371e-33
+H2 Chi-square: 860.8854632341543 dof: 44 p-value: 4.860086707285712e-152
+H3 Kruskal-Wallis statistic: 151.58004948556504 p-value: 9.335020551858379e-32
+
+   actual  predicted
+0       5          5
+1       5          4
+2       5          2
+3       5          1
+4       5          4
+Saved: flipkart_csat_extratrees.joblib
